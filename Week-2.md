@@ -80,3 +80,11 @@ awk -F "\t" '{OFS = "\t"}{print $1, $4, $31, $37, $41, $43, $47}' $tfvar.txt > s
 #make file with just URLs
 awk -F "\t" '{OFS = "\t"}{print $43}' $tfvar.txt > urls.txt
 ```
+
+## make url for all TFs
+`awk -F "\t" '{print $19}' metadata.tsv | uniq | head `
+
+`$ awk -F "\t" '{print $19}' metadata.tsv | uniq | wc -l `                                                       
+253                                                                                                                                                                         
+
+`$ awk -F "\t" '{print $19}' metadata.tsv | uniq | tail -n 252 | head ` 
