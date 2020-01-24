@@ -27,3 +27,4 @@ $ wget https://www.encodeproject.org/files/ENCFF029HOW/@@download/ENCFF029HOW.fa
 
 #### .gz files are zipped
 one way to unzip is `zcat`
+fastest to `zcat file.fastq.gz | head `
