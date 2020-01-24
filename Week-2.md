@@ -35,10 +35,18 @@ cat "file".sh
 #!/bin/bash
 ```
 `.sh` means shell script
+
 check permissions `ls -lah`
-r = read
-w = write
-x = execute
+1. r = read
+2. w = write
+3. x = execute
+
 the order is me // something // the world
+
 `chmod` change mode
 `chmod u+x 'file_to_change.sh`
+
+#### to write
+`nano make_samplesheet.sh`
+#### to run
+`./make_samplesheet.sh`
