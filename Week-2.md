@@ -24,3 +24,6 @@ ee321721ddf85e01b4cff48b4fee3c08  file2.txt
 ```
 $ wget https://www.encodeproject.org/files/ENCFF029HOW/@@download/ENCFF029HOW.fastq.gz
 ```
+
+#### .gz files are zipped
+one way to unzip is `zcat`
