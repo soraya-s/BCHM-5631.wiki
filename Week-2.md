@@ -47,7 +47,36 @@ the order is me // something // the world
 `chmod u+x 'file_to_change.sh`
 
 #### to write (in shell)
-`nano make_samplesheet.sh` > opens a new window to make script. first line is bin bash
+`nano make_samplesheet.sh` > opens a new window to make script. 
+
+first line is bin bash
 to exit: cntl-x, save? Y, enter
 #### to run
 `./make_samplesheet.sh`
+
+### make sample sheet based on user data
+```
+#!/bin/bash
+
+#ask user for their transcription factor
+echo which TF is cool today?
+
+#save user input as variable
+read tfvar
+
+mkdir -p $tfvar
+cd  $tfvar
+
+#pull out all lines that match tfvar
+#NB the absolute file path!
+grep -e $tfvar /mnt/c/Users/sheha/Documents/BCHM_5631/metadata.tsv > $tfvar.txt
+
+#pull out only columns I want & label them
+#awk -F "\t" '{OFS = "\t"}{print "file accession" $1, "experiment accession" $4, "bio replicate number" $31, "paired with column" $37, "md5sum" $41, \
+#"file download url" $43, "controlled_by" $47}' $tfvar.txt > slim.txt
+
+awk -F "\t" '{OFS = "\t"}{print $1, $4, $31, $37, $41, $43, $47}' $tfvar.txt > slim.txt
+
+#make file with just URLs
+awk -F "\t" '{OFS = "\t"}{print $43}' $tfvar.txt > urls.txt
+```
