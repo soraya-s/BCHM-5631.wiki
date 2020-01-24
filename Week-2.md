@@ -28,3 +28,17 @@ $ wget https://www.encodeproject.org/files/ENCFF029HOW/@@download/ENCFF029HOW.fa
 #### .gz files are zipped
 one way to unzip is `zcat`
 fastest to `zcat file.fastq.gz | head `
+
+### writing scripts
+```
+cat "file".sh
+#!/bin/bash
+```
+`.sh` means shell script
+check permissions `ls -lah`
+r = read
+w = write
+x = execute
+the order is me // something // the world
+`chmod` change mode
+`chmod u+x 'file_to_change.sh`
