@@ -46,7 +46,8 @@ the order is me // something // the world
 `chmod` change mode
 `chmod u+x 'file_to_change.sh`
 
-#### to write
-`nano make_samplesheet.sh`
+#### to write (in shell)
+`nano make_samplesheet.sh` > opens a new window to make script. first line is bin bash
+to exit: cntl-x, save? Y, enter
 #### to run
 `./make_samplesheet.sh`
