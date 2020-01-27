@@ -33,7 +33,7 @@ remotes: everything happens locally but then can be pushed to remote so people c
 
 `git status`
 
-`git commit` commits changes to repo
+`git commit` commits changes to repo, add `-m <why message>` to avoid weird error
 
 `git push` pushes to remote
 
