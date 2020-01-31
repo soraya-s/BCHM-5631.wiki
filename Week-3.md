@@ -49,3 +49,9 @@ remotes: everything happens locally but then can be pushed to remote so people c
 * `Users/<id>`
 * `cd scratch` -> `ls` -> `Shares Users`
 
+### branches so I don't screw up everything
+make a new branch ` git checkout -b soraya_branch`
+
+push that to git `git push -u origin soraya_branch`
+
+move back to master: `git checkout master`
