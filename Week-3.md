@@ -40,3 +40,12 @@ remotes: everything happens locally but then can be pushed to remote so people c
 `git pull` pull from remote
 
 `git clone` makes copy from remote
+
+## 01.31.2020 class notes - fiji and stuff.
+* I connect to fiji1 or fiji2 (randomly), which goes to a node, each node = 64 CPUS.
+* each CPU can run a thread, and pipe stuff back and forth to scratch 
+* store final stuff in my home directory, and git clone from scratch
+* ` cd ..` x 4 times
+* `Users/<id>`
+* `cd scratch` -> `ls` -> `Shares Users`
+
