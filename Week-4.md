@@ -8,3 +8,8 @@
 7. to leave the screen: control a d
 8. `screen list` gives name of screen, first 4 numbers are reference
 9. `screen -r [1234]` reattaches me to screen
+
+## move files
+use `mv [filename] <destination>`
+
+for example: `mv test.txt .` puts `test.txt` into current directory
