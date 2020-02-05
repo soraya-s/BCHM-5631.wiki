@@ -19,7 +19,12 @@ alias grep='grep --color=auto'
 
 moving nextflow to bin directory (it is good for things I use a lot to put them into a bin directory)
 ```
-$ cd /Users/sosh9992/                                                                                                                                              $ ls | grep bin                                                                                                                                                    $ mkdir bin                                                                                                                                                        $ ls | grep bin                                                                                                                                                    bin                                                                                                                                                                         $ mv nextflow bin/. 
+$ cd /Users/sosh9992/
+$ ls | grep bin
+$ mkdir bin
+$ ls | grep bin
+bin
+$ mv nextflow bin/. 
 ```
 make new path directory for nextflow: `PATH=$PATH:~/bin` `~` = home dir
 
