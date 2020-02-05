@@ -10,8 +10,11 @@ the nextflow scripts are usually `main.nf`
 
 ### to make nextflow accessible from anywhere
 `$PATH` shows all the different places commands are
+
 ```
-$ which grep                                                                                                                                                       alias grep='grep --color=auto'                                                                                                                                                      /usr/bin/grep 
+$ which grep
+alias grep='grep --color=auto'
+/usr/bin/grep 
 ```
 
 moving nextflow to bin directory (it is good for things I use a lot to put them into a bin directory)
