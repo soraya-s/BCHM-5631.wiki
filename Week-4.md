@@ -13,3 +13,5 @@
 use `mv [filename] <destination>`
 
 for example: `mv test.txt .` puts `test.txt` into current directory
+
+### LEF1 and associated controls fastq.gzs downloaded on 2/3/2020 
