@@ -48,3 +48,12 @@ to look at how container was built: `cat /.singularity.d/Singularity`
 
 to run a specific command without explicitly entering the container: `$ singularity exec multiqc-1.7.img multiqc --help `
 
+## to get ready to run nextflow
+* get the `.bed` file code from the class code git (click on Raw, copy and paste raw code into Atom, then change the text type (at the bottom) to `LF`, then save it with the same name
+* get `run.sh`, same deal as above
+* get `nextflow.connfig`, update email to my email and change file path for design file
+* make sure all the `fastq.gz` files are downloaded and md5sum checked
+* design file: start counting replicates from 1
+* remove urls
+* fastq column: add `fastq/` so that it points to the right place
+* check that controls have unique pointers.
