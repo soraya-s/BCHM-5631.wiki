@@ -57,3 +57,8 @@ to run a specific command without explicitly entering the container: `$ singular
 * remove urls
 * fastq column: add `fastq/` so that it points to the right place
 * check that controls have unique pointers.
+
+## run nextflow
+`$ sbatch run.sh`
+
+to check that it's going: `$ squeue -u sosh9992`
