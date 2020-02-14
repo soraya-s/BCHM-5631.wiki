@@ -62,3 +62,6 @@ to run a specific command without explicitly entering the container: `$ singular
 `$ sbatch run.sh`
 
 to check that it's going: `$ squeue -u sosh9992`
+
+## what nextflow does (what's in the pipeline)
+
