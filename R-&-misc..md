@@ -17,3 +17,5 @@ peak_sizes[3]
 * on right hand side in `environment` you can see what current variables and their values are.
 * you can name vectors with `names()`
 * `$` is so handy
+* `"\n"` makes new line
+* `nchar()` counts length of string
