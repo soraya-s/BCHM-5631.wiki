@@ -1,0 +1,19 @@
+## Table browser on UCSC genome browser (>tools, >table browser) is great for getting files of any type (eg `bed` or `gtf`)
+
+## R
+`https://fiji-viz.colorado.edu/rstudio/`
+
+* use `control enter` to run things
+* `?hist` will pull up `hist` help
+* [] chooses a point in a series
+```
+peak_sizes <- c(10, 80, 300)
+peak_sizes[3]
+```
+* to repeat things: `rep(2,3)` repeats 2 three times
+* `c` = concatenate; eg `rep(c(2,3),3)`
+* adds to sequence: `peak_sizes <- c(peak_sizes, 45, 81, 108)`
+* `peak_sizes[2:3] <- 4` changes positions 2 thru 3 to 4
+* on right hand side in `environment` you can see what current variables and their values are.
+* you can name vectors with `names()`
+* `$` is so handy
