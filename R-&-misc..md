@@ -19,3 +19,8 @@ peak_sizes[3]
 * `$` is so handy
 * `"\n"` makes new line
 * `nchar()` counts length of string
+
+
+```{r}
+this is how I take notes in R
+```
