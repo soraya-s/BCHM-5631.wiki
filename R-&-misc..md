@@ -24,3 +24,9 @@ peak_sizes[3]
 ```{r}
 this is how I take notes in R
 ```
+
+## Genomic Ranges
+* custom R object for storing/performing operations on genomic ranges
+* `rle()` is run length encoding: computes lengths and values of run of equal values
+* turn it around `inverse_rle()`
+* `Iranges` 
