@@ -24,9 +24,17 @@ peak_sizes[3]
 ```{r}
 this is how I take notes in R
 ```
+## When R crashes
+```
+#problem solving steps for when R is crashing:
+# ssh fiji-colorado.edu (in Ubuntu)
+# top -u sosh9992
+# kill <virt # >
+```
 
 ## Genomic Ranges
 * custom R object for storing/performing operations on genomic ranges
 * `rle()` is run length encoding: computes lengths and values of run of equal values
 * turn it around `inverse_rle()`
 * `Iranges` 
+
