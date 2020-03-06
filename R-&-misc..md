@@ -31,6 +31,13 @@ this is how I take notes in R
 # top -u sosh9992
 # kill <virt # >
 ```
+OR
+
+```
+pkill -u sosh9991
+```
+will kill everything!
+
 
 ## Genomic Ranges
 * custom R object for storing/performing operations on genomic ranges
